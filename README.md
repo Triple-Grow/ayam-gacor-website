@@ -16,7 +16,7 @@ Satu file `index.html` dengan 6 tampilan (pindah tampilan lewat hash URL):
 | Tentang Kami | `#tentang` | Filosofi, arti nama & warna brand, visi-misi, The Journey 2026–2030 |
 | Menu | `#menu` | Menu utama, paket + nasi, Paket Komplit & MBG + minuman, ala carte, add on, Gacor Kids |
 | Kemitraan | `#kemitraan` | Paket Basic (Rp65 jt) & Prime (Rp390 jt), tahapan, simulasi BEP, FAQ, form calon mitra |
-| Outlet | `#outlet` | 4 outlet aktif dengan pencarian, filter wilayah, tombol rute Google Maps & WhatsApp |
+| Outlet | `#outlet` | 5 outlet aktif dengan pencarian, filter wilayah, tombol rute Google Maps & WhatsApp |
 | Galeri | `#galeri` | Video, foto outlet & menu, video food review (filter "Food Review"). section "Kata pelanggan Gacor" (6 ulasan Google Maps) |
 
 ## Animasi
@@ -76,13 +76,14 @@ Font (Anton & Plus Jakarta Sans) dimuat dari Google Fonts, jadi butuh internet. 
 
 ## Data outlet aktif
 
-Sumber: dokumen *LOKASI OUTLET 221026* dari tim Ayam Gacor.
+Sumber: dokumen *LOKASI OUTLET 221026* dari tim Ayam Gacor; outlet Depok Raden Saleh ditambahkan 27 Nov 2026 (foto dari tim, titik dari link Google Maps).
 
 | Outlet | Area | Jam buka | Koordinat |
 |---|---|---|---|
 | Ayam Gacor Mayor Oking — Jl. Raya Mayor Oking Jaya Atmaja No. 72, Cirimekar, Kec. Cibinong, Kab. Bogor 16917 | Cibinong | 10.00–22.00 | -6.4700076, 106.8607766 |
 | Ayam Gacor Cibinong Sukahati — Jl. Raya Sukahati No. 84, Sukahati, Kec. Cibinong, Kab. Bogor 16913 | Cibinong | 10.00–24.00 | -6.484831, 106.8173936 |
 | Ayam Gacor Yasmin — Auto 2000, Jl. Ring Road Taman Yasmin RT.05/RW.04, Cibadak, Tanah Sareal, Kota Bogor 16113 | Kota Bogor | 10.00–22.00 | -6.5561693, 106.7772751 |
+| Ayam Gacor Depok Raden Saleh — Jl. Tole Iskandar No. G2, RT.1/RW.25, Sukmajaya, Kec. Sukmajaya, Kota Depok 16412 | Depok | 10.00–22.00 | -6.4044263, 106.8408397 |
 | Ayam Gacor Telukjambe — Jl. HS. Ronggo Waluyo, Sirnabaya, Telukjambe Timur, Karawang 41360 (plus code M8G3+HGW) | Karawang | 10.00–22.00 | -6.323546, 107.3038235 |
 
 ## Sumber konten
